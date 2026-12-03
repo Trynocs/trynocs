@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **[Legend of the Block](https://dc.lotb.net/)**
 
-- 🌱 I’m currently learning **C#**
+- 🌱 I’m currently learning **C**
 
 - 🌱 I’m also advancing my **Minecraft Development** skills.
 
